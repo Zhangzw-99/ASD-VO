@@ -1,0 +1,10 @@
+# PyTorch and torch-scatter require matching CUDA wheels; see README.md.
+numpy==2.2.6
+opencv-python-headless==4.10.0.84
+scipy==1.15.3
+einops==0.8.2
+yacs==0.1.8
+numba==0.66.0
+pypose==0.9.5
+matplotlib==3.8.4
+ninja==1.13.0
